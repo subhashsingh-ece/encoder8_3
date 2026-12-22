@@ -4,9 +4,9 @@
 
 This project implements an **8-to-3 Binary Encoder** using Verilog HDL.
 
-An 8-to-3 encoder is a combinational logic circuit that converts 8 input lines into a 3-bit binary output. When one input line is HIGH, the encoder generates the corresponding 3-bit binary code at its output.
+An 8-to-3 Binary Encoder is a combinational logic circuit that converts 8 input lines into a 3-bit binary output. When one input line is HIGH, the encoder generates the corresponding 3-bit binary code at its output.
 
-The design is implemented using Behavioral Modelling and verified through testbench simulation using **Xilinx Vivado 2025.2**.
+The design is implemented using **Behavioral Modelling** and verified through testbench simulation using **Xilinx Vivado 2025.2**.
 
 ## 🎯 Project Objectives
 
@@ -71,7 +71,7 @@ The design is implemented using Behavioral Modelling with:
 - `case` statements for input pattern selection.
 - `default` condition for handling other input combinations.
 
-RTL source file:
+**RTL Source File:**
 
 `rtl/encoder_8to3.v`
 
@@ -86,7 +86,7 @@ The testbench checks:
 - Correct combinational behavior.
 - Output response to input changes.
 
-Testbench file:
+**Testbench File:**
 
 `testbench/tb_encoder_8to3.v`
 
@@ -98,9 +98,18 @@ The simulation waveform verifies that all 8 one-hot input combinations produce t
 
 ### Simulation Waveform
 
-![8-to-3 Encoder Simulation Waveform](https://github.com/trishikaprasad/encoder_8_3/blob/main/Screenshot%202026-12-22%20132615.png?raw=true)
+<p align="center">
+  <a href="https://github.com/subhashsingh-ece/encoder8_3/blob/0e26466c245718345a6db71a306e1e5e66380017/Screenshot%202026-12-22%20095710.png">
+    <img src="https://github.com/subhashsingh-ece/encoder8_3/blob/0e26466c245718345a6db71a306e1e5e66380017/Screenshot%202026-12-22%20095710.png" alt="8-to-3 Binary Encoder Simulation Waveform" width="800">
+  </a>
+</p>
 
-[View Simulation Waveform](https://github.com/trishikaprasad/encoder_8_3/blob/main/Screenshot%202026-12-22%20132615.png)
+[View Full Simulation Waveform](https://github.com/subhashsingh-ece/encoder8_3/blob/0e26466c245718345a6db71a306e1e5e66380017/Screenshot%202026-12-22%20095710.png)
+
+## 🔗 GitHub Repository
+
+- **Repository:** [8-to-3 Binary Encoder](https://github.com/subhashsingh-ece/encoder8_3)
+- **Simulation Commit:** [View Commit on GitHub](https://github.com/subhashsingh-ece/encoder8_3/commit/0e26466c245718345a6db71a306e1e5e66380017)
 
 ## 🛠️ Tools and Technologies Used
 
@@ -113,7 +122,7 @@ The simulation waveform verifies that all 8 one-hot input combinations produce t
 ## 📁 Repository Structure
 
 ```text
-8-to-3-binary-encoder/
+encoder8_3/
 │
 ├── rtl/
 │   └── encoder_8to3.v
@@ -151,6 +160,7 @@ Through this project, I strengthened my understanding of:
 **B.Tech Electronics and Communication Engineering Student**
 
 Areas of Interest:
+
 - VLSI Design
 - RTL Design
 - Verilog HDL
