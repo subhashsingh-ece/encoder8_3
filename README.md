@@ -28,23 +28,23 @@ The design is implemented using **Behavioral Modelling** and verified through te
 
 ## 🔌 Input and Output Description
 
-| Signal | Direction | Width | Description |
-|---|---|---|---|
-| `A` | Input | 8-bit | Encoder input lines |
-| `Y` | Output | 3-bit | Encoded binary output |
+| Signal | Direction | Width | Description           |
+| ------ | --------- | ----- | --------------------- |
+| `A`    | Input     | 8-bit | Encoder input lines   |
+| `Y`    | Output    | 3-bit | Encoded binary output |
 
 ## 📊 Truth Table
 
 | Active Input | Binary Output |
-|---|---|
-| A[0] = 1 | 000 |
-| A[1] = 1 | 001 |
-| A[2] = 1 | 010 |
-| A[3] = 1 | 011 |
-| A[4] = 1 | 100 |
-| A[5] = 1 | 101 |
-| A[6] = 1 | 110 |
-| A[7] = 1 | 111 |
+| ------------ | ------------- |
+| A[0] = 1     | 000           |
+| A[1] = 1     | 001           |
+| A[2] = 1     | 010           |
+| A[3] = 1     | 011           |
+| A[4] = 1     | 100           |
+| A[5] = 1     | 101           |
+| A[6] = 1     | 110           |
+| A[7] = 1     | 111           |
 
 **Note:** This is a simple one-hot encoder. It assumes only one input is HIGH at a time. If multiple inputs are HIGH, the output is not guaranteed to represent a valid priority result. The default case produces `000` for invalid input combinations.
 
@@ -98,18 +98,14 @@ The simulation waveform verifies that all 8 one-hot input combinations produce t
 
 ### Simulation Waveform
 
-[<p align="center">
-  <a href="https://github.com/subhashsingh-ece/encoder8_3/blob/0e26466c245718345a6db71a306e1e5e66380017/Screenshot%202026-12-22%20095710.png">
-    <img src="https://github.com/subhashsingh-ece/encoder8_3/blob/0e26466c245718345a6db71a306e1e5e66380017/Screenshot%202026-12-22%20095710.png" alt="8-to-3 Binary Encoder Simulation Waveform" width="800">
-  </a>
-</p>
+\<p align="center">   \<a href="[https://github.com/subhashsingh-ece/encoder8_3/blob/cc7df834fcd125938f5d4930c49ee49f9e3fa56a/Screenshot%202026-12-22%20132615.png](https://github.com/subhashsingh-ece/encoder8_3/blob/cc7df834fcd125938f5d4930c49ee49f9e3fa56a/Screenshot%202026-12-22%20132615.png)">     \<img src="[https://github.com/subhashsingh-ece/encoder8_3/blob/cc7df834fcd125938f5d4930c49ee49f9e3fa56a/Screenshot%202026-12-22%20132615.png](https://github.com/subhashsingh-ece/encoder8_3/blob/cc7df834fcd125938f5d4930c49ee49f9e3fa56a/Screenshot%202026-12-22%20132615.png)" alt="8-to-3 Binary Encoder Simulation Waveform" width="800">   \</a> \</p>
 
-[View Full Simulation Waveform](https://github.com/subhashsingh-ece/encoder8_3/blob/0e26466c245718345a6db71a306e1e5e66380017/Screenshot%202026-12-22%20095710.png)](https://github.com/subhashsingh-ece/encoder8_3/blob/main/Screenshot%202026-12-22%20132615.png)
+[View Full Simulation Waveform](https://github.com/subhashsingh-ece/encoder8_3/blob/cc7df834fcd125938f5d4930c49ee49f9e3fa56a/Screenshot%202026-12-22%20132615.png)
 
 ## 🔗 GitHub Repository
 
 - **Repository:** [8-to-3 Binary Encoder](https://github.com/subhashsingh-ece/encoder8_3)
-- **Simulation Commit:** [View Commit on GitHub](https://github.com/subhashsingh-ece/encoder8_3/commit/0e26466c245718345a6db71a306e1e5e66380017)
+- **Latest Simulation Commit:** [View Commit on GitHub](https://github.com/subhashsingh-ece/encoder8_3/commit/cc7df834fcd125938f5d4930c49ee49f9e3fa56a)
 
 ## 🛠️ Tools and Technologies Used
 
