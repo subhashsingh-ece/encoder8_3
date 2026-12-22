@@ -98,13 +98,13 @@ The simulation waveform verifies that all 8 one-hot input combinations produce t
 
 ### Simulation Waveform
 
-<p align="center">
+[<p align="center">
   <a href="https://github.com/subhashsingh-ece/encoder8_3/blob/0e26466c245718345a6db71a306e1e5e66380017/Screenshot%202026-12-22%20095710.png">
     <img src="https://github.com/subhashsingh-ece/encoder8_3/blob/0e26466c245718345a6db71a306e1e5e66380017/Screenshot%202026-12-22%20095710.png" alt="8-to-3 Binary Encoder Simulation Waveform" width="800">
   </a>
 </p>
 
-[View Full Simulation Waveform](https://github.com/subhashsingh-ece/encoder8_3/blob/0e26466c245718345a6db71a306e1e5e66380017/Screenshot%202026-12-22%20095710.png)
+[View Full Simulation Waveform](https://github.com/subhashsingh-ece/encoder8_3/blob/0e26466c245718345a6db71a306e1e5e66380017/Screenshot%202026-12-22%20095710.png)](https://github.com/subhashsingh-ece/encoder8_3/blob/main/Screenshot%202026-12-22%20132615.png)
 
 ## 🔗 GitHub Repository
 
